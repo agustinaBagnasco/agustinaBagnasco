@@ -45,6 +45,6 @@ Transformación digital.
 
 📫 Contacto
 
-LinkedIn: [agustinaBagnasco]
+LinkedIn: [https://www.linkedin.com/in/agustina-bagnasco-590b52354]
 
 Email: [bagnascoagu@gmail.com]
